@@ -143,6 +143,6 @@ Wildberries, DNS и Ozon из окружения запуска недоступ
 
 ## Модель
 
-NVIDIA Nemotron 3 Ultra — 550B параметров (активных 55B).
-Доступна бесплатно через OpenRouter:
-https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free
+**NVIDIA Nemotron 3 Super 120B** (`nvidia/nemotron-3-super-120b-a12b:free`) — мощная модель с хорошей поддержкой структурированных JSON-ответов. Доступна бесплатно через OpenRouter:
+https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b
+
